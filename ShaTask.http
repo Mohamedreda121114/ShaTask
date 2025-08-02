@@ -1,0 +1,6 @@
+@ShaTask_HostAddress = http://localhost:5125
+
+GET {{ShaTask_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
